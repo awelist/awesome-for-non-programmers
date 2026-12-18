@@ -76,7 +76,8 @@ Public datasets, mapping projects, and research efforts open to non-technical co
 Accessible repositories for recipes, ideas, design, media, and everyday community contributions.
 
 - [DevJoke](https://github.com/shrutikapoor08/devjoke) — Community-curated collection of developer humor submitted via pull requests.
-- [Open Drinks](https://github.com/alfg/opendrinks) — Open-source collection of drink recipes open to new submissions.
+- [Devpost Hackathons](https://devpost.com/hackathons) — Directory of online and in-person hackathons, including Low/No Code, Design, and Beginner Friendly tracks where non-programmers can contribute through UX design, research, writing, testing, and pitching.
+-  [Open Drinks](https://github.com/alfg/opendrinks) — Open-source collection of drink recipes open to new submissions.
 - [Owncast](https://github.com/owncast/owncast) — Self-hosted livestreaming server welcoming help with design, media, tutorials, and community engagement.
 - [PetMe](https://github.com/akshitagupta15june/PetMe) — Open platform for animal adoption and welfare welcoming community and content contributions.
 - [Pizza Verse](https://github.com/OpenSource-Communities/pizza-verse/blob/main/README.md#how-to-contribute) — Repository for sharing pizza recipes, regional facts, and traditional foods via Markdown files.
