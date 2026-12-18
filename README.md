@@ -97,20 +97,9 @@ Guides and interactive tools to help non-programmers learn Git, GitHub, and pull
 - [Learn Git Branching](https://pcottle.github.io/learnGitBranching) — Interactive visual playground for practicing Git branching concepts.
 - [Useful Repositories](https://github.com/Aatmaj-Zephyr/A-collection-of-useful-repositories) — Collection of educational repositories across diverse subjects.
 
-## Governance & Review Policy
-
-This list is actively maintained with clear, respectful communication for every contributor:
-
-- **Every PR gets a response:** Maintainers aim to review or acknowledge pull requests within **7 days**, whether merged, requesting changes, or politely declined with a clear reason.
-- **No silent closures:** Pull requests are never closed without an explanation and, where appropriate, guidance on how to make them eligible.
-- **Transparent standards:** Rules apply consistently to both existing entries and new submissions. When standards evolve, existing entries are updated during periodic audits rather than selectively enforced.
-- **Neutral evaluation:** All submissions are evaluated on scope, clarity, active maintenance, and genuine non-code contribution opportunities.
-
 ## Related Awesome Lists
 
-- [Awesome Lists](https://github.com/awelist) — Complete directory of curated Awesome Lists maintained under the `awelist` organization.
-- [Awesome Digital Nomads](https://github.com/awelist/awesome-digital-nomads) — Curated resources, tools, and communities for remote work and location independence.
-- [Awesome Solo Traveler](https://github.com/awelist/awesome-solo-traveler) — Curated resources, guides, and communities for independent travelers.
+- [Awesome Lists](https://github.com/awelist/awesome) — Complete directory of curated Awesome Lists maintained under the `awelist` organization.
 
 ## Contribute
 
