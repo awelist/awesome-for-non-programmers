@@ -67,6 +67,7 @@ Initiatives centered on localization, linguistic documentation, and open speech 
 
 Public datasets, mapping projects, and research efforts open to non-technical contributors.
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open CC BY 4.0 multilingual health reference repository covering 134,700+ Vietnam medical facilities, 60 calculators, and 52 quizzes across 15 locales welcoming writers and translators.
 - [OpenStreetMap](https://www.openstreetmap.org/about) — Free, editable world map maintained by contributors adding roads, buildings, trails, and local points of interest.
 - [Wikidata](https://www.wikidata.org/wiki/Wikidata:Contribute) — Structured open knowledge base that anyone can edit and verify without coding.
 - [Zooniverse](https://www.zooniverse.org/projects) — Citizen science platform where volunteers classify images, transcribe historical records, and assist real research teams.
